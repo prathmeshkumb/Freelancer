@@ -1,0 +1,182 @@
+.mid-section{
+    display: flex;
+    max-width: 1200px;
+    margin: auto;
+}
+.new-list{
+    margin-left: 67px;
+    background-color: transparent;
+    border: none;
+    color: #2c95e0;
+}
+
+
+
+
+.main-content {
+    margin-top: 20px;
+    width: 876px;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-left: 20px;
+    height: 538px;
+    margin-bottom: 46px;
+}
+
+
+.left-card{
+    margin-top: 20px;
+    width: 250px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    height: 149px;
+}
+.left-card img{
+    height: 22px;
+    width: 22px;
+    margin-left: 104px;
+    margin-top: 3px;
+}
+.left-card h2{
+    font-size: 20px;
+    font-weight: bold;
+}
+.name{
+    font-weight: bold;
+    color: rgb(28, 83, 236);
+    font-size: 15px;
+    margin-left: 20px;
+}
+.list-header span{
+    font-size: 20px;
+    font-weight: bold;
+}
+.talk-icons{
+    margin-left: 44%;
+}
+.talk-icons img{
+    width: 24px;
+    height: 24px;
+    margin-left: 20px;
+}
+
+.bottom-info {
+    margin-top: 300px;
+    text-align: center;
+}
+
+.bottom-info h4 {
+        font-size: 16px;
+        font-weight: bold;
+}
+
+.bottom-info p {
+    margin: 10px 0;
+}
+
+.first-task{
+    background-color: transparent;
+    color: black;
+    border: 1px solid gray;
+    cursor: pointer;
+    border-radius:5px;
+    height: 33px;
+    width: 167px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+
+/* Tablet View (≤ 1024px) */
+@media (max-width: 1024px) {
+    .mid-section {
+      flex-direction: column;
+      padding: 0 20px;
+    }
+  
+    .left-card {
+      width: 100%;
+      margin-bottom: 20px;
+      height: auto;
+    }
+  
+    .left-card img {
+      margin-left: auto;
+    }
+  
+    .main-content {
+      width: 100%;
+      margin-left: 0;
+      height: auto;
+    }
+  
+    .talk-icons {
+      margin-left: auto;
+    }
+  
+    .bottom-info {
+      margin-top: 150px;
+    }
+  }
+  
+  /* Mobile View (≤ 600px) */
+  @media (max-width: 600px) {
+    .mid-section {
+      padding: 0 10px;
+    }
+  
+    .left-card h2 {
+      font-size: 18px;
+    }
+  
+    .left-card img {
+      margin-left: auto;
+    }
+  
+    .name {
+      font-size: 14px;
+      margin-left: 0;
+    }
+  
+    .main-content {
+      padding: 15px;
+    }
+  
+    .list-header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
+  
+    .list-header span {
+      font-size: 18px;
+    }
+  
+    .talk-icons {
+      margin-left: 0;
+    }
+  
+    .talk-icons img {
+      margin-left: 10px;
+      width: 22px;
+      height: 22px;
+    }
+  
+    .bottom-info {
+      margin-top: 100px;
+    }
+  
+    .bottom-info h4 {
+      font-size: 16px;
+    }
+  
+    .first-task {
+      width: 100%;
+    }
+  }
+  

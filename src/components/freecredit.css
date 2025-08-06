@@ -1,0 +1,107 @@
+.freeCredit{
+    height: 626px;
+    width: 1520px;
+}
+.bg-image {
+    margin-left: 12%;
+    margin-top: 10px;
+    height: 594px;
+    width: 1176px;
+    /* background-image: url('/images/bg.webp'); */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+   
+}
+.bg-image img{
+    margin-left: 104px;
+    margin-top: 85px;
+}
+.bg-image p{
+    height: 67px;
+    width: 372px;
+    text-align: center;
+}
+.bg-image a{
+    margin-left: 133px;
+    color: rgb(52, 151, 200);
+}
+.bginfo{
+    width: 400px;
+    margin-left: 33%;
+}
+
+
+/* Responsive styles for tablets (≤ 1024px) */
+@media (max-width: 1024px) {
+    .freeCredit {
+      width: 100%;
+      height: auto;
+    }
+  
+    .bg-image {
+      width: 90%;
+      height: auto;
+      margin-left: 5%;
+      padding-bottom: 40px;
+    }
+  
+    .bginfo {
+      width: 90%;
+      margin-left: 5%;
+      text-align: center;
+    }
+  
+    .bg-image img {
+      margin-left: 0;
+      margin-top: 60px;
+      width: 80%;
+      max-width: 300px;
+    }
+  
+    .bg-image p {
+      width: 100%;
+      padding: 0 20px;
+      margin-top: 20px;
+    }
+  
+    .bg-image a {
+      display: inline-block;
+      margin-top: 20px;
+      margin-left: 0;
+    }
+  }
+  
+  /* Responsive styles for mobile (≤ 600px) */
+  @media (max-width: 600px) {
+    .bg-image {
+      background-size: cover;
+      background-position: center;
+    }
+  
+    .bginfo {
+      width: 100%;
+      margin-left: 0;
+      text-align: center;
+    }
+  
+    .bg-image img {
+      width: 70%;
+      margin: 40px auto 20px auto;
+      display: block;
+    }
+  
+    .bg-image p {
+      width: 90%;
+      font-size: 14px;
+      margin: 0 auto;
+    }
+  
+    .bg-image a {
+      font-size: 14px;
+      margin: 20px auto 0 auto;
+      display: block;
+      text-align: center;
+    }
+  }
+  

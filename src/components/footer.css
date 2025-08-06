@@ -1,0 +1,285 @@
+.footer {
+  background-color: black;
+  color: #ffffff;
+  padding: 40px 0 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 250px 1fr auto;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+/* Left Section */
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-logo img {
+  height: 33px;
+  width: 133px;
+}
+
+.footer-options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.language-selector,
+.help-link,
+.accessibility-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.language-selector:hover,
+.help-link:hover,
+.accessibility-link:hover {
+  color: #ffffff;
+}
+
+/* Footer Links */
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.column-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 15px 0;
+  color: #ffffff;
+}
+
+.link-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.link-list li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 1.4;
+  transition: color 0.2s ease;
+}
+
+.link-list li a:hover {
+  color: #ffffff;
+}
+
+.app-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.app-button {
+  display: block;
+}
+
+.app-button img {
+  height: 40px;
+  width: auto;
+  border-radius: 4px;
+}
+
+/* Social Media */
+.footer-social {
+  display: flex;
+  margin-top: 20px;
+}
+.footer-social .social-img{
+  height: 30px;
+  width: 30px;
+}
+
+
+
+.social-link:hover {
+  background-color: #4a5f7a;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  border-top: 1px solid #34495e;
+  padding-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-stats {
+  display: flex;
+  gap: 60px;
+}
+
+.stat {
+  text-align: left;
+}
+
+.stat-number {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #bdc3c7;
+}
+
+.footer-copyright {
+  text-align: right;
+  max-width: 400px;
+}
+
+.footer-copyright p {
+  margin: 0 0 5px 0;
+  font-size: 12px;
+  color: #95a5a6;
+  line-height: 1.4;
+}
+
+.footer-social a {
+  margin-left: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-links {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-social {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+
+
+
+
+/* Tablet View */
+@media (max-width: 768px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-left {
+    align-items: center;
+  }
+
+  .footer-options {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .footer-links {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .footer-column {
+    align-items: center;
+  }
+
+  .link-list {
+    align-items: center;
+  }
+
+  .app-buttons {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-copyright {
+    text-align: center;
+    max-width: 100%;
+  }
+}
+
+/* Mobile View */
+@media (max-width: 480px) {
+  .footer-options {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .footer-links {
+    grid-template-columns: 1fr;
+  }
+
+  .app-buttons {
+    flex-direction: column;
+  }
+
+  .footer-social {
+    gap: 10px;
+  }
+
+  .footer-stats {
+    gap: 15px;
+  }
+
+  .stat-number {
+    font-size: 20px;
+  }
+
+  .footer-logo img {
+    height: 28px;
+    width: 120px;
+  }
+}
